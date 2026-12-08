@@ -1,0 +1,177 @@
+{
+  "retrieval_metrics": {
+    "total_cases": 18,
+    "known_game_cases": 15,
+    "unknown_game_cases": 3,
+    "recall_at_1": 0.9333,
+    "recall_at_3": 1.0,
+    "recall_at_5": 1.0,
+    "mrr": 0.9556
+  },
+  "retrieval_results": [
+    {
+      "case_id": "EXACT-01",
+      "category": "Exact",
+      "expected": "Carrom",
+      "top1_retrieved": "Carrom",
+      "top1_score": 0.6588,
+      "top5_retrieved": "Carrom (0.659) | Othello (0.541) | Housie / Bingo (75-Ball) (0.510) | Sequence (0.501) | Tambola (0.496)",
+      "hit_rank": 1
+    },
+    {
+      "case_id": "EXACT-02",
+      "category": "Exact",
+      "expected": "Scrabble",
+      "top1_retrieved": "Scrabble",
+      "top1_score": 0.8497,
+      "top5_retrieved": "Scrabble (0.850) | Boggle (0.644) | Dominoes (0.580) | Scattergories (0.556) | Codenames (0.549)",
+      "hit_rank": 1
+    },
+    {
+      "case_id": "EXACT-03",
+      "category": "Exact",
+      "expected": "UNO",
+      "top1_retrieved": "UNO",
+      "top1_score": 0.7249,
+      "top5_retrieved": "UNO (0.725) | Sequence (0.585) | Rummy (0.549) | Bhabhi (0.546) | Phase 10 (0.540)",
+      "hit_rank": 1
+    },
+    {
+      "case_id": "VAGUE-01",
+      "category": "Vague",
+      "expected": "Chess, Checkers",
+      "top1_retrieved": "Chess",
+      "top1_score": 0.6925,
+      "top5_retrieved": "Chess (0.693) | Checkers (0.607) | Sequence (0.562) | Othello (0.556) | Stratego (0.541)",
+      "hit_rank": 1
+    },
+    {
+      "case_id": "VAGUE-02",
+      "category": "Vague",
+      "expected": "Monopoly, Business",
+      "top1_retrieved": "Monopoly",
+      "top1_score": 0.605,
+      "top5_retrieved": "Monopoly (0.605) | Business (0.571) | The Game of Life (0.439) | Catan (0.421) | Ludo (0.394)",
+      "hit_rank": 1
+    },
+    {
+      "case_id": "VAGUE-03",
+      "category": "Vague",
+      "expected": "Pictionary, Taboo, Codenames",
+      "top1_retrieved": "Taboo",
+      "top1_score": 0.6669,
+      "top5_retrieved": "Taboo (0.667) | Pictionary (0.666) | Codenames (0.593) | Boggle (0.577) | Scattergories (0.550)",
+      "hit_rank": 1
+    },
+    {
+      "case_id": "INCOMPLETE-01",
+      "category": "Incomplete",
+      "expected": "Tambola",
+      "top1_retrieved": "Tambola",
+      "top1_score": 0.6284,
+      "top5_retrieved": "Tambola (0.628) | Housie / Bingo (75-Ball) (0.431) | Scotland Yard (0.414) | Yahtzee (0.389) | Mendicot (0.384)",
+      "hit_rank": 1
+    },
+    {
+      "case_id": "INCOMPLETE-02",
+      "category": "Incomplete",
+      "expected": "Connect 4",
+      "top1_retrieved": "Connect 4",
+      "top1_score": 0.6509,
+      "top5_retrieved": "Connect 4 (0.651) | Othello (0.444) | Checkers (0.441) | Battleship (0.363) | 2048 (0.362)",
+      "hit_rank": 1
+    },
+    {
+      "case_id": "INCOMPLETE-03",
+      "category": "Incomplete",
+      "expected": "Mendicot",
+      "top1_retrieved": "Mendicot",
+      "top1_score": 0.6238,
+      "top5_retrieved": "Mendicot (0.624) | Court Piece (0.566) | 29 Card Game (0.514) | Call Break (0.512) | Sequence (0.471)",
+      "hit_rank": 1
+    },
+    {
+      "case_id": "CONV-01",
+      "category": "Conversational",
+      "expected": "Teen Patti",
+      "top1_retrieved": "Teen Patti",
+      "top1_score": 0.6763,
+      "top5_retrieved": "Teen Patti (0.676) | Poker (0.557) | Mendicot (0.533) | Hanabi (0.500) | Donkey (0.499)",
+      "hit_rank": 1
+    },
+    {
+      "case_id": "CONV-02",
+      "category": "Conversational",
+      "expected": "Snakes and Ladders",
+      "top1_retrieved": "Ludo",
+      "top1_score": 0.4955,
+      "top5_retrieved": "Ludo (0.495) | Sorry! (0.445) | Snakes and Ladders (0.432) | 2048 (0.425) | Sequence (0.424)",
+      "hit_rank": 3
+    },
+    {
+      "case_id": "CONV-03",
+      "category": "Conversational",
+      "expected": "Jenga",
+      "top1_retrieved": "Jenga",
+      "top1_score": 0.6099,
+      "top5_retrieved": "Jenga (0.610) | Backgammon (0.520) | Sequence (0.495) | Twister (0.489) | Checkers (0.488)",
+      "hit_rank": 1
+    },
+    {
+      "case_id": "MULTI-01",
+      "category": "Multiple Clues",
+      "expected": "Business",
+      "top1_retrieved": "Business",
+      "top1_score": 0.7787,
+      "top5_retrieved": "Business (0.779) | Ticket to Ride (0.483) | The Game of Life (0.467) | Donkey (0.466) | Catan (0.456)",
+      "hit_rank": 1
+    },
+    {
+      "case_id": "MULTI-02",
+      "category": "Multiple Clues",
+      "expected": "Sequence",
+      "top1_retrieved": "Sequence",
+      "top1_score": 0.7653,
+      "top5_retrieved": "Sequence (0.765) | Housie / Bingo (75-Ball) (0.542) | Codenames (0.541) | Chess (0.527) | Donkey (0.525)",
+      "hit_rank": 1
+    },
+    {
+      "case_id": "MULTI-03",
+      "category": "Multiple Clues",
+      "expected": "Pallanguzhi",
+      "top1_retrieved": "Pallanguzhi",
+      "top1_score": 0.6744,
+      "top5_retrieved": "Pallanguzhi (0.674) | Mancala (Classic 6-Pit) (0.520) | Snakes and Ladders (0.502) | Chowka Bara (0.487) | Pachisi (0.432)",
+      "hit_rank": 1
+    },
+    {
+      "case_id": "UNKNOWN-01",
+      "category": "Unknown",
+      "expected": "Game not found in the knowledge base",
+      "top1_retrieved": "Risk",
+      "top1_score": 0.492,
+      "top5_retrieved": "Risk (0.492) | Stratego (0.445) | Catan (0.412) | Scattergories (0.398) | 7 Wonders Duel (0.392)",
+      "hit_rank": "N/A"
+    },
+    {
+      "case_id": "UNKNOWN-02",
+      "category": "Unknown",
+      "expected": "Game not found in the knowledge base",
+      "top1_retrieved": "Sholo Guti",
+      "top1_score": 0.4332,
+      "top5_retrieved": "Sholo Guti (0.433) | Stratego (0.411) | Pictionary (0.404) | Sequence (0.401) | Trivial Pursuit (0.396)",
+      "hit_rank": "N/A"
+    },
+    {
+      "case_id": "UNKNOWN-03",
+      "category": "Unknown",
+      "expected": "Game not found in the knowledge base",
+      "top1_retrieved": "Patchwork",
+      "top1_score": 0.406,
+      "top5_retrieved": "Patchwork (0.406) | Tic-Tac-Toe (0.386) | Sequence (0.366) | Scrabble (0.346) | Tambola (0.329)",
+      "hit_rank": "N/A"
+    }
+  ],
+  "rag_llm_metrics": null,
+  "rag_llm_results": null
+}
